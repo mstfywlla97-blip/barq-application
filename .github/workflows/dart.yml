@@ -14,7 +14,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
+    defaults:
+      run:
+         working-directory: api_sdk
     steps:
       - uses: actions/checkout@v4
 
