@@ -327,7 +327,7 @@ def should_launch_gui():
 
 
 def run_gui():
-    import customtkinter as ctk
+    #import customtkinter as ctk
     from tkinter import messagebox, filedialog
     from PIL import Image
 
