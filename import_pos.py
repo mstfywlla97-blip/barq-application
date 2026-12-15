@@ -1110,7 +1110,7 @@ if __name__ == "__main__":
         bot_thread.start()
 
     if False:
-        run_gui()
+        #run_gui()
     else:
         print("[System] يعمل في وضع الخلفية بدون واجهة رسومية (Headless Mode).", flush=True)
         stop_event = threading.Event()
